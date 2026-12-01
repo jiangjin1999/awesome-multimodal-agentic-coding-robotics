@@ -72,7 +72,7 @@ gitGraph
   commit id: "3.6 Physical applications and experiments"
   commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "383 works here"
   checkout main
-  commit id: "…" tag: "748 works upstream"
+  commit id: "…" tag: "768 works upstream"
 ```
 
 <a id="stage-3"></a>
@@ -2531,4 +2531,4 @@ This repository is released under the [MIT License](./LICENSE). Linked papers, c
 
 We thank Liangcai Gao, Wenshan Wu, Haolin Yang, and Yu Chen.
 
-<p align="center"><sub>⎇ Synced from <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commit/eb8319b6aae8ec0c4bb36b1ae7b019c38ffc2fff"><code>upstream@eb8319b</code></a> · 2026-12-01</sub></p>
+<p align="center"><sub>⎇ Synced from <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commit/ba6719491a48a589296a0dbb298f25650b0030b1"><code>upstream@ba67194</code></a> · 2026-12-01</sub></p>

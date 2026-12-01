@@ -72,7 +72,7 @@ gitGraph
   commit id: "3.6 物理应用与实验"
   commit id: "cherry-pick 2.6 动作模型 × 机器人操作" type: HIGHLIGHT tag: "本分支 383 项"
   checkout main
-  commit id: "…" tag: "上游 748 项"
+  commit id: "…" tag: "上游 768 项"
 ```
 
 <a id="stage-3"></a>
@@ -2531,4 +2531,4 @@ P0 是前提关卡，只判过不过；其余各层检查不同的失败模式�
 
 感谢 Liangcai Gao、Wenshan Wu、Haolin Yang 和 Yu Chen。
 
-<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commit/eb8319b6aae8ec0c4bb36b1ae7b019c38ffc2fff"><code>upstream@eb8319b</code></a> · 2026-12-01</sub></p>
+<p align="center"><sub>⎇ 同步自 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commit/ba6719491a48a589296a0dbb298f25650b0030b1"><code>upstream@ba67194</code></a> · 2026-12-01</sub></p>
