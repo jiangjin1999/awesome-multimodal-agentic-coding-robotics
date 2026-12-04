@@ -75,7 +75,7 @@ gitGraph
   commit id: "3.6 物理応用と実験"
   commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 409 件"
   checkout main
-  commit id: "…" tag: "上流 801 件"
+  commit id: "…" tag: "上流 806 件"
 ```
 
 <a id="stage-3"></a>
@@ -2682,4 +2682,4 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 Liangcai Gao、Wenshan Wu、Haolin Yang、Yu Chen の皆様に感謝します。
 
-<p align="center"><sub>⎇ 同期元 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commit/690d8efeb9cd6de30bf30709efa436972aff4f76"><code>upstream@690d8ef</code></a> · 2026-12-04</sub></p>
+<p align="center"><sub>⎇ 同期元 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commit/8105189da9faa23297378f597365cd043681d987"><code>upstream@8105189</code></a> · 2026-12-04</sub></p>
