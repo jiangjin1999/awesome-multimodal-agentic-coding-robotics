@@ -80,7 +80,7 @@ gitGraph
   commit id: "3.7 効率とリアルタイム実行"
   commit id: "cherry-pick 2.6 行動モデル × ロボット操作" type: HIGHLIGHT tag: "このブランチ 480 件"
   checkout main
-  commit id: "…" tag: "上流 903 件"
+  commit id: "…" tag: "上流 931 件"
 ```
 
 <a id="stage-3"></a>
@@ -3086,4 +3086,4 @@ P0 は前提となる関門で、合否だけを判定します。ほかの各�
 
 Liangcai Gao、Wenshan Wu、Haolin Yang、Yu Chen の皆様に感謝します。
 
-<p align="center"><sub>⎇ 同期元 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commit/fdc13556e478bc4e85d8647e3e4dc5bc0a022ab7"><code>upstream@fdc1355</code></a> · 2026-12-17</sub></p>
+<p align="center"><sub>⎇ 同期元 <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commit/6e9c09a3ceaa765aaf1ae06a15fafea829555ee1"><code>upstream@6e9c09a</code></a> · 2026-12-17</sub></p>

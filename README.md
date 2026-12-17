@@ -77,7 +77,7 @@ gitGraph
   commit id: "3.7 Efficiency and real-time execution"
   commit id: "cherry-pick 2.6 Action models × robot manipulation" type: HIGHLIGHT tag: "480 works here"
   checkout main
-  commit id: "…" tag: "903 works upstream"
+  commit id: "…" tag: "931 works upstream"
 ```
 
 <a id="stage-3"></a>
@@ -3083,4 +3083,4 @@ This repository is released under the [MIT License](./LICENSE). Linked papers, c
 
 We thank Liangcai Gao, Wenshan Wu, Haolin Yang, and Yu Chen.
 
-<p align="center"><sub>⎇ Synced from <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commit/fdc13556e478bc4e85d8647e3e4dc5bc0a022ab7"><code>upstream@fdc1355</code></a> · 2026-12-17</sub></p>
+<p align="center"><sub>⎇ Synced from <a href="https://github.com/jiangjin1999/awesome-multimodal-agentic-coding/commit/6e9c09a3ceaa765aaf1ae06a15fafea829555ee1"><code>upstream@6e9c09a</code></a> · 2026-12-17</sub></p>
